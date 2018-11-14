@@ -1,4 +1,3 @@
-Welcome to the RAP wiki!
 ```flow
 
 st=>start: 开始
